@@ -1,0 +1,31 @@
+# Занятие 8 Задача 1
+new_name = input("Введите имя: ")
+new_age = input("Введите возраст: ")
+file = open("user.txt", "w")
+file.write(f" Имя: {new_name}, возраст: {new_age}")
+file.close()
+print("Данные сохранены")
+
+
+
+    # Занятие 8 Задача 2
+new_name = input("Введите имя: ")
+new_age = input("Введите возраст: ")
+file  = open("user.txt", "r")
+content = file.read()
+file.close()
+print(content)
+file.close()
+
+
+    # Занятие 8 Задача 3
+
+new_name = input("Введите имя: ")
+new_age = input("Введите возраст: ")
+file = open("users.txt", "a")
+file.write(f" Имя: {new_name}, возраст: {new_age}\n")
+file.close()
+file = open("users.txt", "r", encoding="cp1251", )
+content = file.read()
+print(content)
+file.close()

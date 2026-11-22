@@ -1,0 +1,71 @@
+  # Lesson 12.6 tusk 1
+
+employee = {
+   "name: ": "Иван",
+     "age: ": "25",
+    "salary: ": 120000,
+    "departament: ": "IT"
+}
+print(employee.keys())
+print(employee.values())
+print(employee.items())
+
+
+
+
+    # Lesson 12.6 tusk 2
+
+employee = {
+    "name": "Анна",
+    "age": 27,
+    "salary": 140000
+}
+
+print(employee.get("name"))
+print(employee.get("city", "Город не указан"))
+employee["city"] = "Moscow"
+employee["salary"] = 150000
+print(employee)
+
+
+
+    # Lesson 12.6 tusk 3
+
+employees = {
+    "employee1": {
+        "name": "Иван",
+        "age": 25,
+        "salary": 120000
+    },
+    "employee2": {
+        "name": "Анна",
+        "age": 27,
+        "salary": 140000
+    },
+    "employee3": {
+        "name": "Пётр",
+        "age": 30,
+        "salary": 150000
+    }
+}
+
+
+
+for key, value in employees.items():
+    print("Имя: ",value.get("name"))
+
+for key, value_salary in employees.items():
+    print("Зарплата: ", value_salary.get("salary"))
+
+total = 0
+for key, value in employees.items():
+    total += value.get("salary")
+print("Общая сумма: ", total)
+
+
+
+
+
+
+
+

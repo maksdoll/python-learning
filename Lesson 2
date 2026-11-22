@@ -1,0 +1,34 @@
+# 7.1 задача
+
+# Вывести числа от 1 до 100.
+for i in range(100):
+    print(i)
+
+
+
+# Задача 7.2
+#  Вывести таблицу умножения на 7
+for i in range(1, 11):
+    print(7, "x", i, "=", 7 * i)
+
+
+
+
+# Контрольная работа 08.11.2026 г.
+
+name = input ("my name: ")
+Age = float(input("Введите возраст:"))
+a = float (input("number 1: "))
+b = float (input("number 2 "))
+if Age < 18:
+    print('Minor')
+elif Age <= 18:
+    print('Adult') 
+elif Age <= 59:
+    print('Adult') 
+elif Age > 59:
+  print('Older age')
+Addition  = a + b
+print ("Моё имя: ", name)
+print ("Мой возраст: ", Age)
+print ("Сумма чисел: ", Addition)

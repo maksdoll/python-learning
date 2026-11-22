@@ -1,0 +1,29 @@
+# Занятие №4 Задание 1
+
+products = ["Apple", "Orange", "Water", "pineapple", "crawberry"]
+print("Всего продуктов: ", len(products))
+
+
+
+# Занятие №4 Задание 2
+
+games = ["Doom", "Minecraft", "Goida", "Resident evil", "Silent Hill", "GTA"]
+if len(games) >= 6:
+    print("Отличная коллекция!")
+else:
+     print ("Нужно добавить ещё игр!")
+
+
+
+# Занятие №4 Задание 3
+
+products = []
+a = input ("Введи 1 продукт: ")
+b = input ("Введи 2 продукт: ")
+c = input ("Введи 3 продукт: ")
+products.append(a)
+products.append(b)
+products.append(c)
+print(products)
+
+print (len(products))

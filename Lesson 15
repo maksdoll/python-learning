@@ -1,0 +1,43 @@
+# Lesson 12.3 tusk 1
+
+products = ["Ноутбук", "Мышь", "Клавиатура", "Монитор"]
+name = products[0]
+type = products[1]
+for name, type in enumerate (products, start=1):
+    print(name,type)
+
+
+    # Lesson 12.3 tusk 2
+
+employees = [
+    ("Иван", 25, "Backend"),
+    ("Пётр", 30, "Frontend"),
+    ("Анна", 27, "Backend"),
+    ("Сергей", 35, "DevOps"),
+    ("Мария", 24, "Backend")
+]
+
+for index, employees in enumerate(employees, start=1):
+    name,age,type = employees
+    if type == "Backend":
+        print(index, employees)
+
+
+        # Lesson 12.3 tusk 3
+
+orders = [
+    (101, "Ноутбук", 75000, "Оплачен"),
+    (102, "Мышь", 2500, "Не оплачен"),
+    (103, "Клавиатура", 5000, "Оплачен"),
+    (104, "Монитор", 30000, "Оплачен"),
+    (105, "Наушники", 8000, "Не оплачен")
+]
+total = 0
+
+for index, orders in enumerate(orders, start=1):
+
+    num, model, price, status = orders
+    if status == "Оплачен":
+        total += price
+        print(index, model)
+print("Общая сумма:", total)

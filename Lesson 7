@@ -1,0 +1,37 @@
+# Занятие 6 Задача 1
+
+def greet (name_user):
+    name_user = input("Введите имя пользователя: ")
+    print("Привет, {name_user}!")
+
+print("Никита")
+
+
+
+ # Занятие 6 Задача 2
+a = int(input("Введи первое число: "))
+b = int(input("Введи второе число: "))
+def add (a,b):
+    result1 = a+b
+    return result1
+
+def subtract(a, b):
+    result2 = a-b
+    return result2
+
+def multiply(a,b):
+    result3 = a*b
+    return result3
+
+print(multiply(a, b), subtract(a, b), add(a, b))
+
+
+# Занятие 6 Задача 3
+
+age = int(input("Введи возраст: "))
+def check_age (age):
+    if age < 18:
+       return ("Доступ запрещён")
+    else:
+       return ("Доступ разрешён")
+print(check_age (age))

@@ -1,0 +1,30 @@
+   # Занятие 9 Задача 1
+try:
+    age = int(input("Введите возраст: "))
+    print(age)
+except ValueError:
+    print("Ошибка! Нужно вводить число.")
+
+
+
+    # Занятие 9 Задача 2
+try:
+    a = int(input("Введите первое число: "))
+    b = int(input("Введите второе число: "))
+    res = a/b
+    print(res)
+except ValueError:
+    print("Ошибка! Нужно вводить число.")
+except ZeroDivisionError:
+    print("На ноль делить нельзя!")
+
+
+
+    # Занятие 9 Задача 3
+
+try:
+    with open("user1.txt", "r", encoding="utf-8") as file:
+        content = file.read()
+        print(content)
+except FileNotFoundError:
+  print("Файл не найден")

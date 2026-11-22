@@ -1,0 +1,32 @@
+# Занятие №2  Задание №1
+def hello():
+    print ("Привет! Я изучаю Python!")
+
+hello()
+hello()
+hello()
+
+
+
+#             Задание №2
+
+def check_age ():
+    Age1 = float(input("Введите возраст"))
+    if Age1 >= 18:
+        print("Acces succesfull")
+    else:
+        print("Acces denied") 
+
+check_age()
+
+
+
+# Задание №3
+def calculate ():
+    a = float(input("Введи первое число: "))
+    b = float(input("Введи второе число: "))
+    Addition  = a + b
+    Subtraction  = a - b
+    Multiplication  = a * b
+    print (Addition, Subtraction, Multiplication)
+calculate ()

@@ -1,0 +1,54 @@
+   # Занятие 7 Задача 1
+user = {"name": "Nikita", 
+        "age": 27, 
+        "City": "Kem",
+        "Love_speak:": "Python"
+        }
+print(user["name"])
+print(user["age"])
+user["City"] = "Petrozavodsk"
+user["experience"] = "Beginer"
+print(user)
+
+
+
+# Занятие 7 Задача 2
+
+employee = { "name": "Alexandr", 
+            "age": 31,
+            "salary": 670,
+            "position": "Ai - developer"}
+inf = input("name1: ")
+inf1 = int(input("age1: "))
+inf2 = int(input("salary1: "))
+inf3 = input("position1: ")
+
+employee["name"] = inf
+employee["age"] = inf1
+employee["salary"] = inf2
+employee["position"] = inf3
+
+print(employee)
+
+
+if inf1 >= 18:
+    print("Возраст подходит")
+else:
+     print("Возраст не подходит")
+
+
+# Занятие 7 Задача 3
+
+users = {"user1": {
+    "name": "Alex",
+    "age": 25}, 
+    "user2": {
+    "name": "Andrey",
+    "age": 50},
+    "user3": {
+    "name": "Sofia",
+    "age": 17}
+    }
+for value in users.values():
+    print(value)
+    print("общее количество пользователей: ", len(users))

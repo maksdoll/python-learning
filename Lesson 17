@@ -1,0 +1,61 @@
+ # Lesson 12.5 tusk 1
+
+numbers = [45, 12, 89, 3, 27, 64, 10]
+result = sorted(numbers)
+print(result)
+result2 = sorted(numbers, reverse=True)
+print(result2)
+print(numbers)
+
+
+
+
+
+    # Lesson 12.5 tusk 2
+
+products = [
+    ("Ноутбук", 75000),
+    ("Мышь", 2500),
+    ("Клавиатура", 5000),
+    ("Монитор", 30000),
+    ("Наушники", 8000)
+]
+
+result = sorted(products)
+sorted_products = sorted(products, key=lambda product: product[1])
+sorted_products1 = sorted(products, key=lambda product:product[0])
+sorted_products2 = sorted(products, key=lambda product:product[-1])
+print(result)
+print("Самый дешёвый:", sorted_products1[0])
+print("Самый дорогой:", sorted_products2[-1])
+name = products[0]
+type = products[1]
+print("Самый дешёвый:", sorted_products1[0][0])
+print("Самый дорогой:", sorted_products2[-1][-1])
+
+
+
+    # Lesson 12.5 tusk 3
+
+employees = [
+    ("Иван", 25, 120000),
+    ("Пётр", 30, 150000),
+    ("Анна", 27, 140000),
+    ("Сергей", 35, 100000),
+    ("Мария", 24, 160000)
+]
+sorted_products = sorted(employees, key=lambda employe: employe[2])
+print(sorted_products) 
+sorted_products1 = sorted(employees, key=lambda employe: employe[0])
+sorted_products2 = sorted(employees, key=lambda employe:employe[-1])
+salaries = []
+for employee in employees:
+    salaries.append(employee[2])
+print(max(salaries))
+print(min(salaries))
+a = sum((salaries)) / len(salaries)
+print(a)
+
+
+
+

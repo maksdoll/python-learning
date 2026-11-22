@@ -1,0 +1,25 @@
+# Занятие №3 Задание 1
+
+games = ["Doom", "Minecraft", "Goida", "Resident evil", "Silent Hill", "GTA"]
+print (games)
+print (games[0])
+print (games[2])
+print (games[5])
+
+
+# Занятие №3 Задание 2
+
+products = ["Apple", "Orange", "Water"]
+a = (input("Введи продукт: "))
+products.append(a)
+
+print(products)
+
+
+
+# Занятие №3 Задание 3
+
+numbers = [2, 4, 6, 8, 10]
+for number in numbers:
+    Addition  = number * 2
+    print(Addition)

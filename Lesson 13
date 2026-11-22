@@ -1,0 +1,36 @@
+# Lesson 12 tusk 1
+
+numbers = (10, 15, 20, 25, 30)
+print(numbers[0])
+print(numbers[4])
+print(numbers.index(15))
+print(len(numbers))
+
+
+# Lesson 12 tusk 2
+
+user = ("Nikita", 27, "Python", "Moscow")
+print(user[0])
+print(user[1])
+print(user[3])
+
+users = ("Nikita", 28, "Python", "Moscow")
+print(users[1])
+
+
+
+# Lesson 12 tusk 3
+
+employees = [
+    ("Иван", 25, "Backend"),
+    ("Пётр", 30, "Frontend"),
+    ("Анна", 27, "Backend"),
+    ("Сергей", 35, "DevOps"),
+    ("Мария", 24, "Backend")
+    ]
+
+for employee in employees:
+    print("Names employees: ", (employee[0]))
+for employees in employees:
+    if employees [2] == "Backend":
+        print("Names employees: ", (employees))

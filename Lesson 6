@@ -1,0 +1,27 @@
+# Занятие 5 Задача 1 
+a = input("Введите своё имя: ")
+print(a.strip()), 
+print(a.upper()) 
+print(a.lower())
+
+
+
+# Занятие 5 Задача 2
+
+a = input("Придумайте пароль: ")
+if len(a) < 8:
+    print("Пароль слишком короткий")
+else:
+    print("Пароль принят")
+
+
+
+# Занятие 5 Задача 3
+
+name_user = input ("Введите имя: ")
+age = int(input("Введите возраст: "))
+city  = input ("Введите город: ")
+print ("Регистрация завершена!")
+print("Имя: ", name_user.strip())
+print("Город: ", city.strip())
+print ( "Возраст: ", age)

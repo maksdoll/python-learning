@@ -1,0 +1,82 @@
+# Lesson 12.2 tusk 1
+
+product = ("Ноутбук", 75000, "ASUS")
+for products in product:
+    type, price, model = product
+
+    print(type)
+    print(price)
+    print(model)
+
+
+
+        # Lesson 12.2 tusk 2
+
+employees = [
+    ("Иван", 25, "Backend"),
+    ("Пётр", 30, "Frontend"),
+    ("Анна", 27, "Backend"),
+    ("Сергей", 35, "DevOps"),
+    ("Мария", 24, "Backend")
+]
+print("Names employees: ", (len(employees)))
+print("Names employees: ", ((employees)))
+a = "Backend"
+for employee in employees:
+    name, age, function = employee
+    print(name)
+    if function == a:
+        print(name)
+
+    
+
+
+    # Lesson 12.2 tusk 3
+
+orders = [
+    (101, "Ноутбук", 75000, "Оплачен"),
+    (102, "Мышь", 2500, "Не оплачен"),
+    (103, "Клавиатура", 5000, "Оплачен"),
+    (104, "Монитор", 30000, "Оплачен"),
+    (105, "Наушники", 8000, "Не оплачен")
+]
+print("Names employees: ", ((orders)))
+count = 0
+total = 0
+
+for order in orders:
+    num, model, price, status = order
+    if status == "Оплачен":
+        print(price,model)
+
+        count += 1
+        total += price
+print("Количество оплаченных заказов:", count)
+print("Общая сумма:", total)
+
+
+
+
+
+    # Lesson 12.2 tusk 4
+
+orders = [
+    (101, "Ноутбук", 75000, "Оплачен"),
+    (102, "Мышь", 2500, "Не оплачен"),
+    (103, "Клавиатура", 5000, "Оплачен"),
+    (104, "Монитор", 30000, "Оплачен"),
+    (105, "Наушники", 8000, "Не оплачен")
+]
+count = 0
+total = 0
+
+for order in orders:
+    num, model, price, status = order
+    if status == "Оплачен" and price > 10000:
+        print(price,model)
+
+        count += 1
+        total += price
+    print(model)    
+print("Количество оплаченных заказов:", count)
+print("Общая сумма:", total)

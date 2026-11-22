@@ -1,0 +1,56 @@
+
+print ("привет")
+
+name = "никита"
+age = 27
+weight = 103
+goal = "ai - developer"
+print (name, age, weight, goal)
+
+
+name = input ("Моё имя?")
+age = input ("Мой возраст?")
+goal = input ("Любимый язык программирования?")
+weight = input ("Какой вес?")
+print (name, age,goal, weight)
+
+
+number = input ("Число 1")
+number1 = input ("Число 2")
+sum ("Число 1" + "Число 2") 
+print (sum)
+number = input ("Число 1")
+number = input ("Число 2")
+sum1 ("Число 1" + "Число 2") 
+print (sum1)
+
+
+ # 6 задача 
+
+Age = float(input("Введите возраст"))
+if Age < 18:
+    print('Minor')
+elif Age <= 18:
+    print('Adult') 
+elif Age <= 59:
+    print('Adult') 
+elif Age > 59:
+  print('older age')
+
+
+
+
+
+
+
+
+
+# 5 задача
+
+a = float(input("Введи первое число: "))
+b = float(input("Введи второе число: "))
+Addition  = a + b
+Subtraction  = a - b
+Multiplication  = a * b
+Division  = a / b
+print (Addition, Subtraction, Multiplication, Division)

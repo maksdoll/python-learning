@@ -1,0 +1,45 @@
+ # Занятие 10 Задача 1
+import random
+number = random.randint(1, 100)
+print(number)
+
+  # Занятие 10 Задача 2
+import random
+Games = ["Doom", "Minecraft", "Goida", "Resident evil", "Silent Hill", "GTA"]
+Games = random.choice(Games)
+print(Games)
+
+
+
+  # Занятие 10 Задача 3
+
+import math
+try:
+    a = float(input("Введите число: "))
+    res = math.sqrt(a)
+    res2 = math.pow(a, 3)
+    res3 = math.ceil(a)
+    print(res, res3, res2)
+except ValueError:
+    print("Неверно")
+
+
+  # Занятие 10 Задача 4
+
+    import random
+
+number = random.randint(1,100)
+attempt_count = 0
+while attempt_count < 7:
+     a = int(input("Введите число:"))
+     if number == a:
+          print("Поздравляю! Ты угадал!")
+          break
+     elif number > a:
+          print("Моё число больше")  
+     elif number < a:
+          print("Моё число меньше")
+     else:
+          print("Используем только числа!")
+     attempt_count += 1
+print ("Моё число: ", number)
