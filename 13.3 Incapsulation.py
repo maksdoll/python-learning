@@ -9,7 +9,7 @@ class BankAccount:
         self.__balance += amount
 
     def show_balance(self):
-        print("Баланс:", self.__balance)\
+        print("Баланс:", self.__balance)
 
  
 account = BankAccount(5000)

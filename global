@@ -1,0 +1,65 @@
+# Задание 1
+def show_age():
+    age = 27
+    print(age)
+
+show_age()
+
+
+
+# Задание 2
+
+balance = 1000
+
+
+def add_money(amount):
+    global balance
+    balance += amount
+    print(balance)
+
+add_money(500)
+add_money(300)
+
+# Задание 3
+def show_employee(name, age, position):
+    print("Имя:", name)
+    print("Возраст:", age)
+    print("Должность:", position)
+    
+show_employee("Иван", 25, "Python Developer")
+
+# Задание 4
+def create_user(name, age = 18):
+    print("Имя:", name)
+    print("Возраст:",age)
+
+create_user("Иван")
+create_user("Пётр", 30)
+
+
+# Задание 5
+def show_product(name, price, quantity):
+    print("Количество:", quantity)
+    print("Цена: ", price)
+    print("Товар: ", name)
+
+show_product(quantity=5, name="Ноутбук", price=75000)
+
+
+# Задание 6
+
+def calculate_salary(name, salary, bonus = 0):
+    print(salary)
+    print(name)
+    salary_komplex = salary + bonus
+    print(salary_komplex)
+    return salary_komplex
+result_ivan = calculate_salary("Иван", 100000)
+result_petr = calculate_salary("Пётр", 120000, 15000)
+
+print("Иван: ", result_ivan)
+print("Пётр: ", result_petr)
+
+
+
+
