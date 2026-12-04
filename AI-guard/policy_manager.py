@@ -1,19 +1,32 @@
-# Урок 13.3. Инкапсуляция в Python task 1
+# Pet - project policy_manager.py
+from models import Policy
 
+class PolicyManager:
+    def __init__(self):
+        self.policies = []
 
-class BankAccount:
-    def __init__(self, balance):
-        self.__balance = balance
+    def add_policy(self, policy):
+        self.policies.append(policy)
 
-    def deposit(self, amount):
-        self.__balance += amount
+    def show_all_policies(self):
+        for policy in self.policies:
+            policy.show_info()
 
-    def show_balance(self):
-        print("Баланс:", self.__balance)
+    def find_policy_by_id(self, policy_id):
+        for policy in self.policies:
+            if policy.policy_id | policy_id:
+                print ("None")
+            if policy.policy_id == policy_id:
+                return None
+        
+            
+        
+manager = PolicyManager()
 
-account = BankAccount(5000)
+policy1 = Policy (1, "Запрет API-ключей", "Описание правила", "Secrets", "HIGH")
+policy2 = Policy (2, "Защита персональных данных", "Описание правила", "Personal Data", "HIGH")
 
-account.deposit(2000)
-
-
-account.show_balance()
+manager.add_policy(policy1)
+manager.add_policy(policy2)
+print(len(manager.policies))
+manager.show_all_policies()
