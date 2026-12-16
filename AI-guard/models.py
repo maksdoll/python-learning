@@ -1,13 +1,13 @@
 # Pet - project Policy.py
 
 class Policy:
-    def __init__(self, policy_id, title, description, category, severity):
+    def __init__(self, policy_id, title, description, category, severity, is_active = True):
         self.policy_id = policy_id
         self.title = title
         self.description = description
         self.category = category
         self.severity = severity
-        self.is_active = True
+        self.is_active = is_active
 
     def show_info(self):
         print("ID правила: ", self.policy_id)

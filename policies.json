@@ -1,0 +1,18 @@
+[
+    {
+        "policy_id": 1,
+        "title": "Запрет API-ключей",
+        "description": "Запрещено передавать секретные ключи ИИ",
+        "category": "Secrets",
+        "severity": "HIGH",
+        "is_active": true
+    },
+    {
+        "policy_id": 2,
+        "title": "Защита персональных данных",
+        "description": "Запрещено передавать персональные данные клиентов",
+        "category": "Personal Data",
+        "severity": "HIGH",
+        "is_active": true
+    }
+]

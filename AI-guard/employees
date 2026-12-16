@@ -1,0 +1,34 @@
+import json
+
+with open ("employees.json", "w", encoding = "utf-8") as file:
+    json.dump(employees, file, ensure_ascii=False, indent=4)
+
+with open("employees.json", "r", encoding="utf-8") as file:
+    loaded_employee = json.load(file)
+
+print(loaded_employee ["name"])
+
+policy = Policy (1,
+"Запрет API-ключей",
+"Запрещено хранить API-ключи в коде или репозитории.",
+"Secrets",
+"HIGH"
+)
+
+policy.is_active = False
+
+policy_data = policy.__dict__
+print(policy_data)
+
+with open ("policy.json", "w", encoding = "utf-8") as file:
+    json.dump(policy_data, file, ensure_ascii=False, indent=4)
+
+with open("policy.json", "r", encoding="utf-8") as file:
+    loaded_policy = json.load(file)
+print(loaded_policy ["title"])
+
+
+
+
+restored_policy = Policy(**loaded_policy)
+restored_policy.show_info()
